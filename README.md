@@ -59,7 +59,5 @@ Predicted Label: Virginica
 ## License
 This project is licensed under the [MIT License](LICENSE).
 
----
-
 ## Author
 Developed by [song-yg](https://github.com/song-yg)
